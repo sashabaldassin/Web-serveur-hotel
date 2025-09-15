@@ -1,0 +1,304 @@
+/* Définition des variables de couleur */
+:root {
+    --fond: rgb(245 245 245);
+    --section-fond: rgb(255 255 255);
+    --vert: rgb(75, 145, 35);
+    --bleu: rgb(0, 0, 255);
+    --couleur-lien: rgb(0, 0, 255);
+    --defaut: rgb(0, 0, 0);
+    --gris: rgb(229, 231, 235);
+    --aside: rgb(225, 214, 91);
+    --footer: rgb(233, 234, 249);
+    --thead: rgb(0 255 255);
+}
+
+/* Styles pour le mode sombre */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --fond: rgb(20, 20, 20);
+        --section-fond: rgb(30, 30, 30);
+        --vert: rgb(34, 139, 34);
+        --bleu: rgb(70, 130, 180);
+        --couleur-lien: rgb(255, 100, 100);
+        --defaut: rgb(200, 200, 200);
+        --gris: rgb(100, 100, 100);
+        --aside: rgb(128, 128, 0);
+        --footer: rgb(25, 25, 112);
+        --thead: rgb(0, 139, 139);
+    }
+
+    /* Styles pour les liens dans l'élément aside en mode sombre */
+    aside a {
+        color: rgb(255, 255, 255);
+    }
+}
+
+body{
+    margin:0;
+    background-color: #D4D3DC;
+    font-size: 130%;
+}
+
+header {
+    display: flex;
+    white-space: nowrap;
+    background:#054099;
+    align-items: center;
+    justify-content: center;
+    /*Éléments alignés sur la même ligne*/
+
+    border-radius: 1%;
+    padding: 3%;
+}
+
+header h1 {
+    /*Sur tous les formats, le titre est centré*/
+    margin-right: 10%;
+    text-align: center;
+}
+
+header img {
+    width: 8em;
+    /*Unité en em pour que le lien soit cliquable seulement sur l'image*/
+    height: auto;
+
+}
+
+header a{
+    color: rgb(19, 17, 17);
+}
+
+body > nav{
+    margin-top: -2%;
+    background: #054099;
+    padding: 0.5%;
+    margin-bottom: 2%;
+}
+
+nav a{
+    color:#dfcbca;
+}
+
+body > nav ul{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/* fallback */
+@font-face {
+    font-family: 'Material Icons';
+    font-style: normal;
+    font-weight: 400;
+    src: url(https://fonts.gstatic.com/s/materialicons/v142/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2) format('woff2');
+    height: 70%;
+    width: auto;
+  }
+
+
+  .material-icons {
+    font-family: 'Material Icons';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 448%;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -moz-font-feature-settings: 'liga';
+    -moz-osx-font-smoothing: grayscale;
+    height: 70%;
+    width: auto;
+  }
+
+body > nav li{
+    list-style: none;
+    padding: 10px;
+}
+
+body > footer {
+    padding: 2%;
+    background:#AD956B;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+
+main ul {
+    list-style-type: none; /* Enlever les puces */
+    display: flex; /* Utiliser Flexbox */
+    flex-wrap: wrap; /* Enrouler les éléments sur plusieurs lignes */
+    padding: 0; /* Supprimer les marges internes */
+}
+
+main li {
+    background-color: white; /* Fond blanc */
+    border-radius: 10px; /* Coins arrondis */
+    padding: 10px; /* Espace intérieur */
+    margin: 5px; /* Marge autour de chaque élément */
+    flex: 0 0 calc(25% - 20px); /* 25% de largeur, -20px pour la marge */
+    box-sizing: border-box; /* Inclure les marges dans la largeur */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+
+main:has(form) {
+    justify-content: center;
+}
+
+/* Styles pour les paragraphes dans les formulaires */
+form p {
+    width: 100%;
+}
+
+/* Styles pour les boites de champs de saisie */
+fieldset {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+}
+
+/* Styles pour les champs de saisie */
+input {
+    width: 100%;
+    font-size: 140%;
+}
+
+label{
+    font-size: 140%;
+}
+
+/* Styles pour le bouton de soumission */
+input[type="submit"] {
+    width: 50%;
+}
+
+/* Styles pour les icônes des formulaire */
+.material-symbols-outlined {
+    position: relative;
+    font-family: 'Material Symbols Outlined', serif;
+    font-size: 16px;
+    transform: translate(10px, -35px);
+    width: 0;
+    height: 0;
+}
+
+#map {
+    width: 400px; /* Largeur de la carte */
+    height: 300px; /* Hauteur de la carte */
+    margin-left: 40%;
+    margin-right: 40%;
+    margin-bottom: 2%;
+}
+
+.card{
+    background: white;
+    border-radius: 10px;
+    align-item: center;
+    width: 100%;
+    text-align: center
+}
+
+.card h2{
+    text-align: center;
+}
+
+.petit{
+    font-size: 1em;
+}
+
+
+a:not(header a):not(nav a):not(footer a):not(ul a) {
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    box-shadow: 4px 17px 10px #9494b7;
+    color: black;
+    width: 22%;
+    display: block;
+    text-align: center;
+    margin-top: 2%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0.5em;
+    margin-bottom: 1%;
+    text-decoration: none;
+}
+
+
+ul {
+    list-style-type: none; /* Enlève les puces des éléments de la liste */
+    padding: 0;
+    margin: 0;
+    display: flex; /* Utilise Flexbox pour centrer les <li> */
+    justify-content: center; /* Centre les <li> horizontalement */
+    flex-wrap: wrap; /* Permet aux éléments de passer à la ligne suivante si nécessaire */
+    text-align: center; /* Centre le contenu des <li> */
+}
+
+ul li {
+    margin: 1%;
+    padding: 0;
+    display: flex; /* Utilise Flexbox pour centrer le contenu à l'intérieur des <li> */
+    flex-direction: column; /* Arrange les enfants en colonne */
+    align-items: center; /* Centre les enfants horizontalement */
+    justify-content: center; /* Centre les enfants verticalement */
+}
+
+ul li a {
+    display: inline-block; /* Pour permettre l'alignement central */
+    text-align: center; /* Centre le texte à l'intérieur du lien */
+}
+
+h3, h2, p, .id {
+    text-align: center;
+}
+
+.id {
+    margin-bottom: 2%;
+}
+
+
+/*Ajouter un appartement */
+.appart {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.appart h2 {
+    margin-bottom: 10px;
+}
+
+/*Ajouter un appartement */
+.appart .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 160%;
+    color: #000;
+    border: 1px solid black;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.appart .btn:hover {
+    background-color: #0056b3;
+}
+
+/*Ajouter de l'effet au "bouton" */
+a:not(header a):not(nav a):not(footer a):not(ul a):hover {
+    background-color: #054099;
+    color: white;
+}
+
+
+
+
+
